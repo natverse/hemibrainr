@@ -18,6 +18,7 @@
 \alias{primary_dendrite_cable}
 \alias{primary_neurite_cable}
 \alias{tract_cable}
+\alias{cable_width}
 \title{Extract axonic/dendritic points/cable from a neuron/neuronlist}
 \usage{
 axonic_points(x, ...)
@@ -53,6 +54,8 @@ primary_dendrite_cable(x, ...)
 primary_neurite_cable(x, ...)
 
 tract_cable(x, ...)
+
+cable_width(x, ...)
 }
 \arguments{
 \item{x}{a neuron/neuronlist object that has its axons/dendrites labelled in swc format in its neuron$d dataframes}

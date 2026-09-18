@@ -15,10 +15,10 @@ These objects are imported from other packages. Follow the links
 below to see their documentation.
 
 \describe{
-  \item{foreach}{\code{\link[foreach:foreach]{\%do\%}}, \code{\link[foreach:foreach]{\%dopar\%}}}
+  \item{foreach}{\code{\link[foreach:\%do\%]{\%do\%}}, \code{\link[foreach:\%dopar\%]{\%dopar\%}}}
 
-  \item{magrittr}{\code{\link[magrittr:pipe]{\%>\%}}}
+  \item{magrittr}{\code{\link[magrittr:\%>\%]{\%>\%}}}
 
-  \item{nat}{\code{\link[nat:nlapply]{progress_natprogress}}}
+  \item{nat}{\code{\link[nat:progress_natprogress]{progress_natprogress()}}}
 }}
 

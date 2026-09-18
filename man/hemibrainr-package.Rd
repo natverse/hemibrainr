@@ -6,6 +6,8 @@
 \alias{hemibrainr-package}
 \title{hemibrainr: Code for Working with Data from Janelia FlyEM's Hemibrain Project and the flywire data sets``}
 \description{
+\if{html}{\figure{logo.svg}{options: style='float: right' alt='logo' width='120'}}
+
 Useful functions for pre-processing and analysing data from Janelia FlyEM's hemibrain project \url{https://www.janelia.org/project-team/flyem/hemibrain}. Data can be accessed from a neuPrint instance \url{https://neuprint.janelia.org/} using the R package neuprintr.
 }
 \seealso{
@@ -22,6 +24,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Alexander Bates \email{alexander.shakeel.bates@gmail.com} (\href{https://orcid.org/0000-0002-1195-0445}{ORCID})
   \item Gregory Jefferis \email{jefferis@gmail.com} (\href{https://orcid.org/0000-0002-0587-9355}{ORCID})
 }
 
