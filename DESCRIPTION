@@ -79,7 +79,7 @@ Imports:
     xfun
 Remotes: 
     natverse/neuprintr,
-    natverse/rcatmaid,
+    catmaid=natverse/rcatmaid,
     natverse/nat.templatebrains,
     natverse/nat.jrcbrains,
     natverse/elmr,
@@ -89,7 +89,8 @@ Remotes:
     natverse/nat.flybrains,
     schlegelp/nat.hdf5,
     karthik/rdrop2,
-    dbaston/bitsqueezr
+    dbaston/bitsqueezr,
+    qs=qsbase/qs
 Language: en-GB
 URL: https://github.com/flyconnectome/hemibrainr, https://flyconnectome.github.io/hemibrainr
 BugReports: https://github.com/flyconnectome/hemibrainr/issues
