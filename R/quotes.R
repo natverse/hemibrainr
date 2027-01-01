@@ -84,7 +84,9 @@ plot_inspirobot <- function(cycle = NULL){
 #' @param collapse Whether to combine into one character vector. Words
 #' will be separated by the character entered here. Default \code{NULL}, is not to combine.
 #' @examples
+#' \dontrun{
 #' randomwords(10, 2, collapse = "_")
+#' }
 #' @references https://www.randomlists.com/random-words
 #' @return returns a character vector
 #' @seealso \code{\link{plot_inspirobot}}

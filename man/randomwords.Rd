@@ -22,7 +22,9 @@ Generate random words. Wordlist from
 \href{https://www.randomlists.com/random-words}{randomlists}.
 }
 \examples{
+\dontrun{
 randomwords(10, 2, collapse = "_")
+}
 }
 \references{
 https://www.randomlists.com/random-words
