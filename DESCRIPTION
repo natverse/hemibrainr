@@ -31,7 +31,6 @@ Suggests:
     fastcluster,
     reticulate,
     doParallel,
-    qs,
     rdrop2,
     arrow,
     doSNOW,
@@ -89,8 +88,7 @@ Remotes:
     natverse/nat.flybrains,
     schlegelp/nat.hdf5,
     karthik/rdrop2,
-    dbaston/bitsqueezr,
-    qs=qsbase/qs
+    dbaston/bitsqueezr
 Language: en-GB
 URL: https://github.com/flyconnectome/hemibrainr, https://flyconnectome.github.io/hemibrainr
 BugReports: https://github.com/flyconnectome/hemibrainr/issues
