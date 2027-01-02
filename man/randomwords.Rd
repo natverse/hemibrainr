@@ -18,16 +18,11 @@ will be separated by the character entered here. Default \code{NULL}, is not to 
 returns a character vector
 }
 \description{
-Generate random words. Wordlist from
-\href{https://www.randomlists.com/random-words}{randomlists}.
+Generate random words, chosen from the common English words in
+  \code{stringr::\link[stringr]{words}}.
 }
 \examples{
-\dontrun{
 randomwords(10, 2, collapse = "_")
-}
-}
-\references{
-https://www.randomlists.com/random-words
 }
 \seealso{
 \code{\link{plot_inspirobot}}
