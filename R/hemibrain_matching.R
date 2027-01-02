@@ -263,7 +263,6 @@ hemibrain_matching <- function(ids = NULL,
     unsaved = match_cycle[["unsaved"]]
     if(length(unsaved)){
       plot_inspirobot()
-      say_encouragement(initials)
       if(flytable){ # seatable
         flytable_matches_update(selected, dataset = "hemibrain")
       }else{ # google sheet
@@ -287,6 +286,7 @@ hemibrain_matching <- function(ids = NULL,
       }
       saved = c(unsaved, saved)
       unsaved = c()
+      say_encouragement(initials)
     }
     match.more = hemibrain_choice("Match more neurons? y/n ")
   }
@@ -518,7 +518,6 @@ lm_matching <- function(ids = NULL,
     p = must_be("Continue (enter) or save (s)? ", answers = c("","s"))
     if(p=="s"|end){
       plot_inspirobot()
-      say_encouragement(initials)
       # Read!
       gs2 = gsheet_manipulation(FUN = googlesheets4::read_sheet,
                                 ss = selected_file,
@@ -543,12 +542,12 @@ lm_matching <- function(ids = NULL,
                     ws = "lm")
       unsaved = c()
       gs = gs2
+      say_encouragement(initials)
       rgl::bg3d("white")
     }
   }
   if(length(unsaved)){
     plot_inspirobot()
-    say_encouragement(initials)
     # Read!
     gs2 = gsheet_manipulation(FUN = googlesheets4::read_sheet,
                               ss = selected_file,
@@ -703,7 +702,6 @@ fafb_matching <- function(ids = NULL,
     selected$user = initials
     if(length(unsaved)){
       plot_inspirobot()
-      say_encouragement(initials)
       # Read!
       gs2 = hemibrain_match_sheet(selected_file = selected_file, sheet = repository)
       selected.unsaved = subset(selected, selected[[id]]%in%unsaved)
@@ -721,6 +719,7 @@ fafb_matching <- function(ids = NULL,
       }
       saved = c(unsaved, saved)
       unsaved = c()
+      say_encouragement(initials)
     }
     match.more = hemibrain_choice("Match more neurons? y/n ")
   }

@@ -300,7 +300,6 @@ LR_matching <- function(ids = NULL,
     selected$user = initials
     if(length(unsaved)){
       plot_inspirobot()
-      say_encouragement(initials)
       if(flytable){ # seatable
         flytable_matches_update(selected)
       }else{ # google sheet
@@ -322,6 +321,7 @@ LR_matching <- function(ids = NULL,
       }
       saved = c(unsaved, saved)
       unsaved = c()
+      say_encouragement(initials)
     }
     match.more = hemibrain_choice("Match more neurons? ")
   }
